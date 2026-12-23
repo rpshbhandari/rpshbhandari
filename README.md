@@ -1,8 +1,17 @@
 ### Hi, I'm Rupesh 👋
 
-I build Microsoft Dynamics 365 Business Central extensions in AL, and Python tools and open data for Nepal's tax and finance rules.
+I'm a Microsoft Dynamics 365 Business Central functional consultant. I build extensions in AL, and Python tools and open data for Nepal's tax and finance rules.
 
-🌐 [rupeshbhandari.com.np](https://www.rupeshbhandari.com.np/) · ✍️ [blog](https://blog.rupeshbhandari.com.np/) · 🧮 [tools](https://tools.rupeshbhandari.com.np/) · 📚 [books](https://books.rupeshbhandari.com.np/) · 📊 [data](https://data.rupeshbhandari.com.np/)
+🌐 [rupeshbhandari.com.np](https://www.rupeshbhandari.com.np/)
+
+### On the web
+
+| Site | What's there |
+| --- | --- |
+| [Blog](https://blog.rupeshbhandari.com.np/) | Business Central how-tos, Python and finance |
+| [Tools](https://tools.rupeshbhandari.com.np/) | Free browser tools for Nepal tax and finance, PDFs, networks, developers and Business Central |
+| [Books](https://books.rupeshbhandari.com.np/) | Programming and accounting books, free to read online |
+| [Data](https://data.rupeshbhandari.com.np/) | Nepal's tax and finance rates as JSON |
 
 ### Business Central
 
@@ -11,6 +20,7 @@ I build Microsoft Dynamics 365 Business Central extensions in AL, and Python too
 | [al-page-navigator](https://github.com/rpshbhandari/al-page-navigator) | VS Code extension: inserts a Page Navigator page into an AL project and picks a free page ID from `app.json` |
 | [Dimension-Correction](https://github.com/rpshbhandari/Dimension-Correction) | Correct dimensions on posted documents and ledger entries through a worksheet, with an audit log |
 | [MailMyReport](https://github.com/rpshbhandari/MailMyReport) | Email generated reports to configured recipients, with per-report subject, body and recipients |
+| [bc-games](https://github.com/rpshbhandari/bc-games) | Seven games inside Business Central as one AL app, from 2048 to matching bank lines and applying payments, with leaderboards |
 | [BCIntegration](https://github.com/rpshbhandari/Python-Projects/tree/main/BCIntegration) | Python clients for Business Central's OData web services: filters, paging, create, update and delete |
 
 ### Nepal tax and finance
